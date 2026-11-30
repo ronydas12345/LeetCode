@@ -6,18 +6,16 @@
 #         self.right = right
 class Solution:
     def diameterOfBinaryTree(self, root: Optional[TreeNode]) -> int:
-        res = [0]
+        if not root: return 0
+        dia = 0
 
-        def dfs(node):
-            if not node:
-                return 0
-
-            l = dfs(node.left)
-            r = dfs(node.right)
-
-            res[0] = max(res[0], l + r)
-
-            return 1 + max(l, r)
+        def dfs(root):
+            nonlocal dia
+            if not root: return 0
+            l = dfs(root.left)
+            r = dfs(root.right)
+            dia = max(dia, l + r)
+            return max(l, r) + 1
 
         dfs(root)
-        return res[0]
+        return dia
