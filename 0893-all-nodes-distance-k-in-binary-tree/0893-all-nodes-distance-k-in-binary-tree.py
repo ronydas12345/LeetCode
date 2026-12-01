@@ -1,40 +1,32 @@
-# Definition for a binary tree node.
-# class TreeNode:
-#     def __init__(self, x):
-#         self.val = x
-#         self.left = None
-#         self.right = None
-
 class Solution:
     def distanceK(self, root: TreeNode, target: TreeNode, k: int) -> List[int]:
         parent = {}
 
-        def get_parents(root, p):
-            if not root: return
-            parent[root] = p
-            get_parents(root.left, root)
-            get_parents(root.right, root)
-        
+        def get_parents(node, p):
+            if not node:
+                return
+            parent[node] = p
+            get_parents(node.left, node)
+            get_parents(node.right, node)
+
         get_parents(root, None)
 
-        q = [(target, 0)]
+        q = deque([target])
         visited = {target}
-        head = 0
+        level = 0
 
-        while head < len(q):
-            c, d = q[head]
+        while q:
+            if level == k:
+                break
 
-            if d == k:
-                res = []
-                for node, val in q[head:]:
-                    res.append(node.val)
-                return res
+            n1 = len(q)
+            for _ in range(n1):
+                c = q.popleft()
+                for nxt in (c.left, c.right, parent[c]):
+                    if nxt and nxt not in visited:
+                        visited.add(nxt)
+                        q.append(nxt)
             
-            head += 1
+            level += 1
 
-            for nxt in (c.left, c.right, parent[c]):
-                if nxt and nxt not in visited:
-                    visited.add(nxt)
-                    q.append((nxt, d + 1))
-        
-        return []
+        return [node.val for node in q]
