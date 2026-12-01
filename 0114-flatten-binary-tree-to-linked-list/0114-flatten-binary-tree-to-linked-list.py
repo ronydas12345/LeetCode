@@ -9,7 +9,7 @@ class Solution:
         """
         Do not return anything, modify root in-place instead.
         """
-        c = root
+        """c = root
         while c:
             if c.left:
                 pre = c.left
@@ -19,4 +19,18 @@ class Solution:
                 c.right = c.left
                 c.left = None
             c = c.right
-        return c
+        return c"""
+
+        if not root: return None
+
+        self.flatten(root.left)
+        self.flatten(root.right)
+
+        if root.left:
+            c = root.left
+            while c.right:
+                c = c.right
+            c.right = root.right
+            root.right = root.left
+            root.left = None
+
