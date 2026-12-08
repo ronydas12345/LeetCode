@@ -1,3 +1,5 @@
+from collections import deque
+
 """
 # Definition for a Node.
 class Node:
@@ -10,18 +12,16 @@ class Node:
 
 class Solution:
     def connect(self, root: 'Optional[Node]') -> 'Optional[Node]':
-        def connect_next(root):
-            if not root: return None
+        if not root: return None
+        q = deque([root])
 
-            lvl = root
-            while lvl.left:
-                c = lvl
-                while c:
-                    c.left.next = c.right
-                    if c.next:
-                        c.right.next = c.next.left
-                    c = c.next
-                lvl = lvl.left
+        while q:
+            s = len(q)
+            for i in range(s):
+                n = q.popleft()
+                if i < s - 1:
+                    n.next = q[0]
+                if n.left: q.append(n.left)
+                if n.right: q.append(n.right)
         
-        connect_next(root)
         return root
