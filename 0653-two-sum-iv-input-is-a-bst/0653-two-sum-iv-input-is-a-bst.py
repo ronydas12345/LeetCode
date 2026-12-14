@@ -6,12 +6,14 @@
 #         self.right = right
 class Solution:
     def findTarget(self, root: Optional[TreeNode], k: int) -> bool:
-        visited = set()
-
-        def dfs(root):
-            if not root: return False
-            if k - root.val in visited: return True
-            visited.add(root.val)
-            return dfs(root.left) or dfs(root.right)
+        n = set()
         
-        return dfs(root)
+        def search(root):
+            nonlocal n
+            if not root: return False
+            if (k - root.val) in n:
+                return True
+            n.add(root.val)
+            return search(root.left) or search(root.right)
+        
+        return search(root)
