@@ -12,10 +12,9 @@ class Solution:
             nonlocal n
             if not root: return
 
-            n.append(root.val)
             dfs(root.left)
+            n.append(root.val)
             dfs(root.right)
         
         dfs(root)
-        n.sort()
         return n[k - 1]
