@@ -136,6 +136,7 @@ ___
 | [0392-is-subsequence](https://github.com/ronydas12345/LeetCode/tree/master/0392-is-subsequence) |
 | [0979-di-string-match](https://github.com/ronydas12345/LeetCode/tree/master/0979-di-string-match) |
 | [1250-longest-common-subsequence](https://github.com/ronydas12345/LeetCode/tree/master/1250-longest-common-subsequence) |
+| [2632-apply-bitwise-operations-to-make-strings-equal](https://github.com/ronydas12345/LeetCode/tree/master/2632-apply-bitwise-operations-to-make-strings-equal) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/ronydas12345/LeetCode/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [4136-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ronydas12345/LeetCode/tree/master/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Dynamic Programming
@@ -457,6 +458,7 @@ ___
 | [0222-count-complete-tree-nodes](https://github.com/ronydas12345/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/ronydas12345/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ronydas12345/LeetCode/tree/master/0268-missing-number) |
+| [2632-apply-bitwise-operations-to-make-strings-equal](https://github.com/ronydas12345/LeetCode/tree/master/2632-apply-bitwise-operations-to-make-strings-equal) |
 ## String Matching
 |  |
 | ------- |
