@@ -55,6 +55,7 @@ ___
 | [1018-largest-perimeter-triangle](https://github.com/ronydas12345/LeetCode/tree/master/1018-largest-perimeter-triangle) |
 | [1127-last-stone-weight](https://github.com/ronydas12345/LeetCode/tree/master/1127-last-stone-weight) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/ronydas12345/LeetCode/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
+| [2533-bitwise-xor-of-all-pairings](https://github.com/ronydas12345/LeetCode/tree/master/2533-bitwise-xor-of-all-pairings) |
 | [3143-longest-unequal-adjacent-groups-subsequence-i](https://github.com/ronydas12345/LeetCode/tree/master/3143-longest-unequal-adjacent-groups-subsequence-i) |
 | [3773-minimum-pair-removal-to-sort-array-i](https://github.com/ronydas12345/LeetCode/tree/master/3773-minimum-pair-removal-to-sort-array-i) |
 | [4112-maximize-expression-of-three-elements](https://github.com/ronydas12345/LeetCode/tree/master/4112-maximize-expression-of-three-elements) |
@@ -462,6 +463,7 @@ ___
 | [0231-power-of-two](https://github.com/ronydas12345/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ronydas12345/LeetCode/tree/master/0268-missing-number) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/ronydas12345/LeetCode/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
+| [2533-bitwise-xor-of-all-pairings](https://github.com/ronydas12345/LeetCode/tree/master/2533-bitwise-xor-of-all-pairings) |
 | [2632-apply-bitwise-operations-to-make-strings-equal](https://github.com/ronydas12345/LeetCode/tree/master/2632-apply-bitwise-operations-to-make-strings-equal) |
 ## String Matching
 |  |
@@ -536,4 +538,8 @@ ___
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/ronydas12345/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Brainteaser
+|  |
+| ------- |
+| [2533-bitwise-xor-of-all-pairings](https://github.com/ronydas12345/LeetCode/tree/master/2533-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
